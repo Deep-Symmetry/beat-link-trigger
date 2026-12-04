@@ -2,17 +2,19 @@
   "private": true,
   "description": "Used to build the documentation site, not the project itself.",
   "dependencies": {
-    "@antora/pdf-extension": "^1.0.0-beta.4"
+    "@antora/pdf-extension": "^1.0.0-beta.4",
+    "antora-pagefind-extension": "github:marcphilipp/antora-pagefind-extension#df8fd204eb7d45a57f8ca543248a5e6e7720e172"
   },
   "devDependencies": {
     "@antora/cli": "3.1.10",
-    "@antora/lunr-extension": "^1.0.0-alpha.10",
-    "@antora/site-generator": "3.1.10"
+    "@antora/site-generator": "3.1.10",
+    "http-server": "^14.1.1"
   },
   "scripts": {
     "local-docs": "npx antora --fetch doc/antora-playbook-embedded.yml",
     "hosted-docs": "npx antora --fetch doc/antora-playbook-hosted.yml",
-    "test-docs": "npx antora --fetch doc/antora-playbook-test.yml"
+    "test-docs": "npx antora --fetch doc/antora-playbook-test.yml",
+    "serve": "http-server target/classes/user_guide -a localhost -c-1 --port 8080"
   },
   "repository": {
     "type": "git",

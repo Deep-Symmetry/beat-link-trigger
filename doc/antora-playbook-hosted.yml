@@ -20,8 +20,8 @@ content:
 antora:
   extensions:
   - '@antora/pdf-extension'
-  - require: '@antora/lunr-extension'
-    index_latest_only: true
+  - 'antora-pagefind-extension'
+
 ui:
   bundle:
     url: https://deepsymmetry.org/media/antora/ui-bundle-3-self.zip

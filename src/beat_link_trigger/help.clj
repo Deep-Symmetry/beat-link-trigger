@@ -99,7 +99,7 @@
    (user-guide-link "README.html"))
   ([section]
    (when-let [port (help-server)]
-     (str "http://127.0.0.1:" port "/guide/beat-link-trigger/" section))))
+     (str "http://127.0.0.1:" port "/guide/beat-link-trigger/main/" section))))
 
 (defn show-user-guide
   "Opens a web browser window on the locally-served user guide copy,

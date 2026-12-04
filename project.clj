@@ -11,8 +11,8 @@
                  [org.deepsymmetry/electro "0.1.4"]
                  [org.deepsymmetry/beat-link "8.1.0-SNAPSHOT"]
                  [beat-carabiner "8.1.0-SNAPSHOT"]
-                 [cheshire "6.2.0"]
-                 [cider/cider-nrepl "0.63.1"]
+                 [cheshire "6.2.1"]
+                 [cider/cider-nrepl "0.64.1"]
                  [clj-commons/pomegranate "1.2.25"]
                  [com.cemerick/url "0.1.1"]
                  [com.fifesoft/rstaui "3.3.2"]
@@ -35,7 +35,7 @@
                  [org.apache.maven/maven-artifact "3.9.11"]
                  [overtone/midi-clj "0.5.0" :exclusions [overtone/at-at]]
                  [overtone/osc-clj "0.9.0"]
-                 [ring/ring-core "1.15.5"]
+                 [ring/ring-core "1.15.6"]
                  [ring/ring-defaults "0.7.1"]
                  [seesaw "1.5.0"]
                  [selmer "1.13.5"]
@@ -46,7 +46,8 @@
                  ;; This last one can go away once all project snapshots are migrated.
                  "sonatype-snapshots"       "https://oss.sonatype.org/content/repositories/snapshots"}
 
-  :profiles {:dev     {:repl-options {:init-ns beat-link-trigger.core
+  :profiles {:dev     {:dependencies [[ring/ring-devel "1.15.6"]]
+                       :repl-options {:init-ns beat-link-trigger.core
                                       :welcome (println "beat-link-trigger loaded.")}
                        :jvm-opts     ["-XX:-OmitStackTraceInFastThrow"
                                       "-XX:+UseZGC"]}
