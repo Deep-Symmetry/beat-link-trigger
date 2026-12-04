@@ -18,4 +18,6 @@ IgnoreURLs:
   - "//txl20.com"
   - "//unix.stackexchange.com/questions/405229/"
   - "//www.miglayout.com"
+  - "//www.paypal.com"
   - "//www.wireshark.org"
+  - "//www.youtube.com"
