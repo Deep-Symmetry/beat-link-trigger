@@ -20,7 +20,8 @@ content:
 antora:
   extensions:
   - '@antora/pdf-extension'
-  - 'antora-pagefind-extension'
+  - require: antora-pagefind-extension
+    shortcut: /
 
 ui:
   bundle:

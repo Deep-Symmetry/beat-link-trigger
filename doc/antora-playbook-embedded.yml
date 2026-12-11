@@ -10,7 +10,8 @@ content:
     start_path: doc
 antora:
   extensions:
-  - antora-pagefind-extension
+  - require: antora-pagefind-extension
+    shortcut: /
 ui:
   bundle:
     url: https://deepsymmetry.org/media/antora/ui-bundle-3-self.zip
