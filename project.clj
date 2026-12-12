@@ -4,7 +4,7 @@
   :scm {:name "git" :url "https://github.com/Deep-Symmetry/beat-link-trigger"}
   :license {:name "Eclipse Public License 2.0"
             :url  "https://www.eclipse.org/legal/epl-2.0/"}
-  :dependencies [[org.clojure/clojure "1.12.6"]
+  :dependencies [[org.clojure/clojure "1.12.8"]
                  [org.clojure/core.async "1.9.865"]
                  [org.clojure/data.csv "1.1.1"]
                  [org.clojure/tools.cli "1.4.256"]
@@ -12,7 +12,7 @@
                  [org.deepsymmetry/beat-link "8.1.0-SNAPSHOT"]
                  [beat-carabiner "8.1.0-SNAPSHOT"]
                  [cheshire "6.2.1"]
-                 [cider/cider-nrepl "0.64.1"]
+                 [cider/cider-nrepl "0.65.1"]
                  [clj-commons/pomegranate "1.2.25"]
                  [com.cemerick/url "0.1.1"]
                  [com.fifesoft/rstaui "3.3.2"]

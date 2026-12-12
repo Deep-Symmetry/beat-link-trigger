@@ -27,6 +27,7 @@ This change log follows the conventions of
 ### Fixed
 
 - The link used to try to open the embedded user guide had apparantly been broken for some time!
+- Updated the embedded Carabiner version to 1.3.0 which fixes a crash at startup on some architectures.
 - It turns out that the XDJ-AZ always uses Device Library Plus IDs, so we can’t use the DeviceSQL downloads safely. We are working on supporting Device Library Plus when we can’t make DBServer queries.
 - Changed the build workflow in GitHub Actions to go back to using Java 17 because of a [bug in the Clojure compiler](https://clojure.atlassian.net/browse/CLJ-2838) that would cause BLT to crash when running on any Java version older than Java 21 if it was compiled under Java 21.
   Once that compiler bug is fixed, we can go back to compiling under Java 21.
